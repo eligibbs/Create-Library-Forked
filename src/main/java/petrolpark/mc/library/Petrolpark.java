@@ -89,10 +89,10 @@ public class Petrolpark {
         
         if (DatagenModLoader.isRunningDataGen()) PetrolparkDatagen.prepareDatagen();
 
-        Shared.ctor(modEventBus, modContainer);
-
         REGISTRATE.registerEventListeners(modEventBus);
         DESTROY_REGISTRATE.registerEventListeners(modEventBus);
+
+        Shared.ctor(modEventBus, modContainer);
 
         // Registration
         Badges.register();
@@ -147,7 +147,7 @@ public class Petrolpark {
     @GetPetrolparkSharedFeatures
     public static final SharedFeatureFlag[] getEnabledSharedFeatureFlags() {
         return new SharedFeatureFlag[]{};
-        //return new SharedFeatureFlag[]{SharedFeatureFlag.CENTRIFUGE, SharedFeatureFlag.INEBRIATION, SharedFeatureFlag.CRYING};
+        //return new SharedFeatureFlag[]{SharedFeatureFlag.HORSE_MILL};
     };
 
     private void init(final FMLCommonSetupEvent event) {
